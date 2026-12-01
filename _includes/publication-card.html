@@ -1,5 +1,5 @@
 {% assign pub = include.pub %}
-<div class='paper-box'><div class='paper-box-image'><div>{% if pub.badge %}<div class="badge">{{ pub.badge }}</div>{% endif %}<img src='{{ pub.image }}' alt="{{ pub.title | escape }}" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div>{% if pub.badge %}<div class="badge">{{ pub.badge }}</div>{% endif %}<img src='{{ pub.image }}' alt="{{ pub.title | escape }}" width="100%"{% if pub.image_aspect_ratio %} style="aspect-ratio: {{ pub.image_aspect_ratio }}; object-fit: fill;"{% endif %}></div></div>
 <div class='paper-box-text' markdown="1">
 
 {% if pub.title_url %}[{{ pub.title }}]({{ pub.title_url }}){% else %}{{ pub.title }}{% endif %}
