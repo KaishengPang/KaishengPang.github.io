@@ -12,6 +12,9 @@ main:
   - title: "Publications"
     url: "/#publications"
 
+  - title: "Service"
+    url: "/#academic-service"
+
   - title: "Selected Honors"
     url: "/#selected-honors"
 
