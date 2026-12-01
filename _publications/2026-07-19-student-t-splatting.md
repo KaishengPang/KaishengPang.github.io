@@ -3,6 +3,8 @@ title: "Particle–Field Reconstruction of Dynamic Smoke via Student-t Splatting
 date: 2026-07-19
 display_order: 2
 badge: "AAAI 2027"
+venue: "AAAI Conference on Artificial Intelligence (AAAI, CCF-A)"
+year: 2027
 image: "images/AAAI2027.png"
 image_aspect_ratio: "2 / 1"
 authors:
