@@ -2,7 +2,7 @@
 title: "ActiveScale: Scaling Active Perception for Robots across Model, Data, and Hardware"
 title_url:
 date: 2026-09-16
-display_order: 3
+display_order: 4
 badge: "Under Review"
 image: "images/ActiveScale.webp"
 authors:
